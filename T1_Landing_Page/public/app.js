@@ -1,0 +1,1 @@
+function submitForm(){const n=document.querySelector('#name').value.trim(),e=document.querySelector('#email').value.trim();document.querySelector('#msg').textContent=n&&e.includes('@')?'Thanks, '+n+'. Your details have been submitted.':'Enter a name and valid email.'}
